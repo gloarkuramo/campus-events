@@ -1,0 +1,80 @@
+### All events
+GET http://localhost:3000/api/events
+
+### Search
+GET http://localhost:3000/api/events?q=game
+
+### One event
+GET http://localhost:3000/api/events/2
+
+### Event that does not exist
+GET http://localhost:3000/api/events/999
+
+### Create an event
+POST http://localhost:3000/api/events
+Content-Type: application/json
+
+{
+  "title": "Pierogi workshop",
+  "date": "2026-12-03T17:00",
+  "location": "Student kitchen",
+  "capacity": 15
+}
+
+### Invalid event
+POST http://localhost:3000/api/events
+Content-Type: application/json
+
+{ "title": "xbb", "date": "tomorrow", "capacity": -5 }
+
+### Update event 4
+PUT http://localhost:3000/api/events/6
+Content-Type: application/json
+
+{
+  "title": "Pierogi workshop",
+  "date": "2026-12-03T17:00",
+  "location": "Student kitchen",
+  "capacity": 20
+}
+
+### Delete event 4
+DELETE http://localhost:3000/api/events/6
+
+
+### Delete event that does not exist
+DELETE http://localhost:3000/api/events/999
+
+
+### Stats
+GET http://localhost:3000/api/stats
+
+
+
+###Delete all events
+DELETE http://localhost:3000/api/events/3
+
+
+
+### Invalid event
+POST http://localhost:3000/api/events
+Content-Type: application/json
+
+{ "title": "Party oerkmgoerjgoierjgiorenjgerngjierngjiernigejrionqei[jgnrwijgnwrpijeagbwrtepoq[jgwt4pigwrptingpirtjg[iwrg[orwjinrqepiengipqepiqepiqineinqeprgpijqengpijeqrnv dfskgvm[jernpieqrjg[iqejeqpkgn[qerngpernvgpinfdjvei=rong[r4j", 
+"date": "2026-10-15T18:00", "location": "Almaty","capacity": 10 }
+
+
+### from only
+GET http://localhost:3000/api/events?from=2026-11-01
+
+### sort by title
+GET http://localhost:3000/api/events?sort=title
+
+### q + sort
+GET http://localhost:3000/api/events?q=night&sort=title
+
+### all three
+GET http://localhost:3000/api/events?q=a&from=2026-10-20&sort=title
+
+### invalid from
+GET http://localhost:3000/api/events?from=yesterday

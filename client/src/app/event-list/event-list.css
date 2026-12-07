@@ -1,0 +1,31 @@
+input {
+  width: 100%;
+  max-width: 24rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+select {
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+.count {
+  color: #666;
+}
+h2 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: 1.35rem;
+}
+.past-section {
+  margin-top: 2rem;
+}
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+}

@@ -1,0 +1,12 @@
+<section class="summary" aria-label="Event summary">
+  <p><strong>{{ eventCount() }}</strong> events</p>
+  <p><strong>{{ totalCapacity() }}</strong> total capacity</p>
+  <p>
+    Next upcoming:
+    @if (nextUpcomingTitle(); as title) {
+      <strong>{{ title }}</strong>
+    } @else {
+      <strong>No upcoming events</strong>
+    }
+  </p>
+</section>
