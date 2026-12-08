@@ -1,0 +1,23 @@
+@if (stats(); as s) {
+  <section class="stats">
+    <div class="stat">
+      <span class="value">{{ s.count }}</span>
+      <span class="label">events</span>
+    </div>
+    <div class="stat">
+      <span class="value">{{ s.totalCapacity }}</span>
+      <span class="label">places in total</span>
+    </div>
+    <div class="stat">
+      @if (s.nextEvent; as next) {
+        <a class="value" [routerLink]="['/events', next.id]">{{ next.title }}</a>
+        <span class="label">next event · {{ next.date | date: 'EEE d MMM, HH:mm' }}</span>
+      } @else {
+        <span class="value">—</span>
+        <span class="label">no upcoming events</span>
+      }
+    </div>
+  </section>
+} @else if (error()) {
+  <p class="error">Could not load statistics.</p>
+}

@@ -1,0 +1,29 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f2f6fb;
+}
+.value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0a4a96;
+  text-decoration: none;
+}
+a.value:hover {
+  text-decoration: underline;
+}
+.label {
+  color: #666;
+  font-size: 0.9rem;
+}
+.error {
+  color: #b00020;
+}

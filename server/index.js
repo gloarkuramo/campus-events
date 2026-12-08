@@ -1,7 +1,11 @@
 import express from 'express';
+import cors from 'cors';
+
 
 const app = express();
 app.use(express.json());
+
+app.use(cors({ origin: 'http://localhost:4200' }));
 
 app.use((req, res, next) => {
   const start = Date.now();
@@ -27,7 +31,7 @@ let events = [
     id: 2,
     title: 'Hackathon: apps for the city',
     description: 'Build an app that makes life in Kraków easier. Teams of 3 to 5, prizes for the top three.',
-    date: '2026-11-07T09:00',
+    date: '2027-01-17T09:00',
     location: 'Lab 204',
     capacity: 40,
   },
